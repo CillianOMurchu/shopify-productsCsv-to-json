@@ -1,0 +1,398 @@
+Handle,Title,Body (HTML),Vendor,Product Category,Type,Tags,Published,Option1 Name,Option1 Value,Option1 Linked To,Option2 Name,Option2 Value,Option2 Linked To,Option3 Name,Option3 Value,Option3 Linked To,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Unit Price Total Measure,Unit Price Total Measure Unit,Unit Price Base Measure,Unit Price Base Measure Unit,Variant Barcode,Image Src,Image Position,Image Alt Text,Gift Card,SEO Title,SEO Description,Google Shopping / Google Product Category,Google Shopping / Gender,Google Shopping / Age Group,Google Shopping / MPN,Google Shopping / Condition,Google Shopping / Custom Product,Google Shopping / Custom Label 0,Google Shopping / Custom Label 1,Google Shopping / Custom Label 2,Google Shopping / Custom Label 3,Google Shopping / Custom Label 4,product highlights (product.metafields.custom.product_highlights),Protein Per Bar (product.metafields.custom.protein_per_bar),specs (product.metafields.custom.specs),Google: Custom Product (product.metafields.mm-google-shopping.custom_product),Age group (product.metafields.shopify.age-group),Allergen information (product.metafields.shopify.allergen-information),Beverage product form (product.metafields.shopify.beverage-product-form),Detailed ingredients (product.metafields.shopify.detailed-ingredients),Dietary preferences (product.metafields.shopify.dietary-preferences),Dietary supplements (product.metafields.shopify.dietary-supplements),Dietary use (product.metafields.shopify.dietary-use),Flavor (product.metafields.shopify.flavor),Ingredient category (product.metafields.shopify.ingredient-category),Target gender (product.metafields.shopify.target-gender),Complementary products (product.metafields.shopify--discovery--product_recommendation.complementary_products),Related products (product.metafields.shopify--discovery--product_recommendation.related_products),Related products settings (product.metafields.shopify--discovery--product_recommendation.related_products_display),Search product boosts (product.metafields.shopify--discovery--product_search_boost.queries),Variant Image,Variant Weight Unit,Variant Tax Code,Cost per item,Status
+barebells,Barebells,<p>All barebell variants</p>,Peach Nutrition,"Food, Beverages & Tobacco > Food Items > Snack Foods > Cereal & Granola Bars","","",false,Flavour,Salty Peanut,,,,,,,,,0.0,shopify,deny,manual,1.60,2.60,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Barebells_salty_peanut.jpg?v=1756902233,1,"",false,,,,,,,,,,,,,,,,,,,peanuts,,,vegetarian,,,,,,,,,,,kg,,,draft
+barebells-salty-peanut-1,Barebells - Salty Peanut,"<p data-start=""101"" data-end=""228""><strong data-start=""101"" data-end=""228"">Sweet, salty, and seriously satisfying — Barebells Salty Peanut is a bold flavor combo that hits all the right notes.</strong></p>
+<p data-start=""230"" data-end=""449"">Loaded with crunchy peanuts, wrapped in a creamy chocolate coating, and packed with 20g of protein, it’s the perfect balance of indulgence and performance. No added sugar, just crave-worthy fuel to keep you going.</p>",Barebells,"Food, Beverages & Tobacco > Food Items > Snack Foods","",format:bar,true,Title,Default Title,,,,,,,,,55.0,shopify,deny,manual,1.60,2.60,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Barebells_salty_peanut.jpg?v=1756902233,1,"",false,,,423,,,,,,,,,,,an-incredible-heading,'20,,,,,,,high-protein; no-added-msg; no-artificial-flavors; no-artificial-sweeteners,,,,,,,,,,,g,,1.64,active
+barebells-salty-peanut-1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Barebells_salty_peanut_description.jpg?v=1756902313,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+rice-cream-1-kg-rich-cream-cookies,Rice Cream 1 kg – Rich Cream Cookies,"<p data-start=""227"" data-end=""307"">Delight in the creamy, indulgent taste of <strong data-start=""269"" data-end=""304"">Rice Cream – Rich Cream Cookies</strong>.</p>
+<p data-start=""309"" data-end=""481"">This 1 kg tub features a <strong data-start=""334"" data-end=""361"">smooth rice-based cream</strong> blended with the irresistible flavor of <strong data-start=""402"" data-end=""427"">crunchy cookie pieces</strong>, making it perfect for shakes, desserts, or baking.</p>
+<p data-start=""483"" data-end=""625"">Rich in protein and easy to digest, it’s an ideal choice for <strong data-start=""544"" data-end=""622"">athletes, fitness enthusiasts, or anyone seeking a delicious protein boost</strong>.</p>
+<p data-start=""627"" data-end=""646""><strong data-start=""627"" data-end=""644"">Key Benefits:</strong></p>
+<ul data-start=""648"" data-end=""947"">
+<li data-start=""648"" data-end=""714"">
+<p data-start=""650"" data-end=""714""><strong data-start=""650"" data-end=""674"">High-quality protein</strong> to support muscle growth and recovery</p>
+</li>
+<li data-start=""715"" data-end=""782"">
+<p data-start=""717"" data-end=""782""><strong data-start=""717"" data-end=""735"">Creamy texture</strong> with real cookie pieces for indulgent flavor</p>
+</li>
+<li data-start=""783"" data-end=""836"">
+<p data-start=""785"" data-end=""836""><strong data-start=""785"" data-end=""802"">Versatile use</strong> in shakes, desserts, or recipes</p>
+</li>
+<li data-start=""837"" data-end=""902"">
+<p data-start=""839"" data-end=""902""><strong data-start=""839"" data-end=""857"">Easy to digest</strong>, perfect for daily protein supplementation</p>
+</li>
+<li data-start=""903"" data-end=""947"">
+<p data-start=""905"" data-end=""947""><strong data-start=""905"" data-end=""917"">1 kg tub</strong>, convenient for regular use</p>
+</li>
+</ul>",IOGenix,"Food, Beverages & Tobacco > Food Items > Cooking & Baking Ingredients > Canned & Dry Milk > Powdered Milk","","Protein Powder, recovery",true,Title,Default Title,,,,,,,,,1000.0,shopify,deny,manual,5.90,12.99,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_IsolateProfessional_1kg_CremaRicaCookies_cover_ddbbff38-afec-4f2d-b593-309e6e497e87.jpg?v=1755788460,1,"",false,,"Enjoy Rice Cream 1 kg – Rich Cream Cookies by IO Genix. Smooth rice-based cream with crunchy cookie pieces, high in protein, perfect for shakes, desserts, and baking.",,,,,,,,,,,,,,,,,,,,high-protein,,,,,,,,,,,kg,,5.90,active
+rice-cream-1-kg-rich-cream-cookies,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_CreamRice1kg_description.png?v=1755788460,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+protein-muffin-chocolate-with-chocolate-cream-choco-chips,Protein Muffin – Chocolate with Chocolate Cream + Choco Chips,"<p data-end=""439"" data-start=""334"">Indulge in the rich, chocolatey goodness of the <strong data-start=""320"" data-end=""394"">iO.Genix Protein Muffin – Chocolate with Chocolate Cream + Choco Chips</strong>.</p>
+<p data-start=""399"" data-end=""567"">This single 50g muffin is a delightful treat featuring a <strong data-start=""456"" data-end=""478"">moist cocoa sponge</strong>, a <strong data-start=""482"" data-end=""509"">creamy chocolate center</strong>, and a generous topping of <strong data-start=""537"" data-end=""564"">crunchy chocolate chips</strong>.</p>
+<p data-start=""569"" data-end=""727"">Each muffin provides <strong data-start=""590"" data-end=""607"">4g of protein</strong>, making it an excellent choice for a <strong data-start=""645"" data-end=""667"">post-workout snack</strong>, a <strong data-start=""671"" data-end=""695"">mid-day energy boost</strong>, or a <strong data-start=""702"" data-end=""724"">guilt-free dessert</strong>.</p>
+<p data-start=""729"" data-end=""748""><strong data-start=""729"" data-end=""746"">Key Benefits:</strong></p>
+<p data-start=""752"" data-end=""809""><strong data-start=""752"" data-end=""780"">4g of protein per muffin</strong> to support muscle recovery</p>
+<p data-start=""812"" data-end=""872""><strong data-start=""812"" data-end=""829"">Low in sugars</strong>, ideal for those monitoring their intake</p>
+<p data-start=""875"" data-end=""941""><strong data-start=""875"" data-end=""900"">Rich chocolate flavor</strong> with a creamy center and crunchy chips</p>
+<p data-start=""944"" data-end=""1004""><strong data-start=""944"" data-end=""978"">Convenient single-serving size</strong> for on-the-go enjoyment</p>
+<p data-start=""1007"" data-end=""1098""><strong data-start=""1007"" data-end=""1045"">Made with high-quality ingredients</strong>, including egg whites and whey protein concentrate</p>",IOGenix,"Food, Beverages & Tobacco > Food Items > Bakery > Muffins","",Protein Muffin,true,Title,Default Title,,,,,,,,,50.0,shopify,deny,manual,0.92,1.60,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_ProteinMuffins_Chocandchococream_chocolatechips_cover_73b98581-61b8-4ea7-bb56-497aed5e0f2b.jpg?v=1755788545,1,"",false,,"Enjoy Protein Muffin – Chocolate with Chocolate Cream + Choco Chips. Cocoa muffin with chocolate cream and chocolate chips, 4g of protein to support recovery.",,,,,,,,,,,,,,,,,,,,high-protein,,,chocolate,,,,,,,,g,,0.92,active
+protein-muffin-chocolate-with-chocolate-cream-choco-chips,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_ProteinMuffins_Chocandchococream_chocolatechips_description.png?v=1755788545,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+protein-muffin-chocolate-white-choco-cream-choco-chips,Protein Muffin – Chocolate + White Choco Cream + Choco Chips,"<p data-start=""297"" data-end=""423"">Enjoy the perfect balance of indulgence and nutrition with <strong data-start=""356"" data-end=""420"">Protein Muffin – Chocolate + White Choco Cream + Choco Chips</strong>.</p>
+<p data-start=""425"" data-end=""602"">Each soft, moist muffin is baked with <strong data-start=""463"" data-end=""484"">rich cocoa sponge</strong>, filled with a <strong data-start=""500"" data-end=""533"">creamy white chocolate center</strong>, and topped with <strong data-start=""551"" data-end=""579"">decadent chocolate chips</strong> for extra sweetness.</p>
+<p data-start=""604"" data-end=""758"">Packed with <strong data-start=""616"" data-end=""640"">high-quality protein</strong> to support muscle maintenance and recovery, these muffins are a guilt-free treat you can enjoy any time of the day.</p>
+<p data-start=""760"" data-end=""779""><strong data-start=""760"" data-end=""777"">Key Benefits:</strong></p>
+<p data-start=""783"" data-end=""850"">Delicious <strong data-start=""793"" data-end=""813"">chocolate muffin</strong> with white chocolate cream filling</p>
+<p data-start=""853"" data-end=""916"">Boosted with <strong data-start=""866"" data-end=""890"">high-quality protein</strong> to fuel muscle recovery</p>
+<p data-start=""919"" data-end=""995"">Perfect for <strong data-start=""931"" data-end=""951"">on-the-go snacks</strong>, post-workout treats, or healthy desserts</p>
+<p data-start=""998"" data-end=""1065"">Soft, satisfying texture with rich chocolate flavor in every bite</p>",IOGenix,"Food, Beverages & Tobacco > Food Items > Bakery > Muffins","",Protein Muffin,true,Title,Default Title,,,,,,,,,50.0,shopify,deny,manual,0.92,1.60,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_ProteinMuffins_ChocwithWhitechococream_chocolatechips_cover_9c4d6847-7ee7-4802-ac90-f7c37e3bb679.jpg?v=1755788730,1,"",false,,"Enjoy Protein Muffin – Chocolate + White Choco Cream + Choco Chips. Soft cocoa muffin with creamy white chocolate filling and chocolate chips, high in protein to support recovery.",,,,,,,,,,,,,,,,,,,,high-protein,,,chocolate,,,,,,,,g,,0.92,active
+protein-muffin-chocolate-white-choco-cream-choco-chips,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_ProteinMuffins_ChocwithWhitechococream_chocolatechips_description.png?v=1755788730,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whey-sublime-1-5-kg-rochello,Whey Sublime 1.5 kg – Rochello,"<p data-start=""95"" data-end=""131""><strong data-start=""95"" data-end=""129"">Whey Sublime 1.5 kg – Rochello</strong></p>
+<p data-start=""133"" data-end=""303"">Treat yourself to a protein shake inspired by a classic confection, blending smooth milk chocolate, roasted hazelnuts, and delicate wafer with creamy praline sweetness.</p>
+<p data-start=""305"" data-end=""432"">Each serving delivers <strong data-start=""327"" data-end=""346"">24 g of protein</strong> to fuel lean muscle growth, speed recovery, and support your daily nutrition goals.</p>
+<p data-start=""434"" data-end=""585"">Smooth, easy to mix, and perfect for athletes, fitness enthusiasts, and chocolate lovers who want a protein shake that tastes like a premium dessert.</p>",IOGenix,"Food, Beverages & Tobacco > Food Items > Snack Foods","","Protein Powder, recovery",true,Title,Default Title,,,,,,,,,1500.0,shopify,deny,manual,29.95,49.50,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/7FA26043-2B71-47CD-A1A3-FF0E93751D4E.jpg?v=1755682247,1,"",false,Whey Sublime 1.5kg – Rochello,"Enjoy Whey Sublime 1.5kg – Rochello. Chocolate, hazelnut, and praline flavor with 24g of protein per serving to support muscle growth and recovery.",,,,,,,,,,,,,,an-increadible-heading,,,milk,,,high-protein,,,,,,,,,,,kg,,29.95,active
+whey-sublime-1-5-kg-rochello,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WheySublime_1.5kg_Rochello_description.png?v=1755682247,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whey-sublime-1-5-kg-black-cookies-cheesecake,Whey Sublime 1.5 kg – Black Cookies Cheesecake,"<p data-start=""77"" data-end=""129""><strong data-start=""77"" data-end=""127"">Whey Sublime 1.5 kg – Black Cookies Cheesecake</strong></p>
+<p data-start=""131"" data-end=""254"">Indulge in dessert-like flavor with a decadent mix of creamy cheesecake, rich cocoa cookie pieces, and a hint of vanilla.</p>
+<p data-start=""256"" data-end=""386"">Each serving delivers <strong data-start=""278"" data-end=""297"">24 g of protein</strong> to support lean muscle growth, enhance recovery, and keep you performing at your best.</p>
+<p data-start=""388"" data-end=""524"">Smooth, easy to mix, and perfect for athletes, gym-goers, and flavor seekers who want a protein shake that tastes as good as it works.</p>",IOGenix,"Food, Beverages & Tobacco > Food Items > Snack Foods","","Protein Powder, recovery",true,Title,Default Title,,,,,,,,,1500.0,shopify,deny,manual,29.95,49.50,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WheySublime_1.5kg_BlackCookiesCheesecake_cover_a49e16b6-9ede-4c85-8e93-a5d7d996006b.jpg?v=1755789107,1,"",false,Whey Sublime 1.5kg – Black Cookies Cheesecake,Enjoy Whey Sublime 1.5kg – Black Cookies Cheesecake. Cheesecake with chocolate cookie pieces and 24g of protein per serving for muscle growth and recovery.,,,,,,,,,,,,,,,,,milk,,,high-protein,,,,,,,,,,,kg,,29.95,active
+whey-sublime-1-5-kg-black-cookies-cheesecake,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WheySublime_1.5kg_BlackCookiesCheesecake_cover.jpg?v=1755789107,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whey-sublime-1-5-kg-black-cookies-cheesecake,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WheySublime_1.5kg_BlackCookiesCheesecake_description.png?v=1755789107,3,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whey-sublime-1-5-kg-cookie-dough,Whey Sublime 1.5 kg – Cookie Dough,"<p data-start=""69"" data-end=""109""><strong data-start=""69"" data-end=""107"">Whey Sublime 1.5 kg – Cookie Dough</strong></p>
+<p data-start=""111"" data-end=""266"">Satisfy your sweet tooth and fuel performance with the taste of buttery vanilla cookie dough, rich chocolate chips, and a touch of caramelized sweetness.</p>
+<p data-start=""268"" data-end=""384"">Each serving delivers <strong data-start=""290"" data-end=""309"">24 g of protein</strong> to build lean muscle, speed recovery, and support daily nutrition goals.</p>
+<p data-start=""386"" data-end=""515"">Smooth, easy to mix, and perfect for athletes, gym-goers, and dessert lovers who want a protein shake that tastes like a treat.</p>",IOGenix,"Food, Beverages & Tobacco > Food Items > Snack Foods","","Protein Powder, recovery",true,Title,Default Title,,,,,,,,,1500.0,shopify,deny,manual,29.95,49.50,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WheySublime_1.5kg_CookieDough_cover.jpg?v=1755789439,1,"",false,Whey Sublime 1.5kg – Cookie Dough,Enjoy Whey Sublime 1.5kg – Cookie Dough. Vanilla cookie dough with chocolate chips and 24g of protein per serving for muscle growth and recovery.,,,,,,,,,,,,,,,,,milk,,,high-protein,,,,,,,,,,,kg,,29.95,active
+whey-sublime-1-5-kg-cookie-dough,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WheySublime_1.5kg_CookieDough_description.png?v=1755789439,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whey-sublime-1-5-kg-jumanjix,Whey Sublime 1.5 kg – Jumanjix,"<p data-start=""66"" data-end=""102""><strong data-start=""66"" data-end=""100"">Whey Sublime 1.5 kg – Jumanjix</strong></p>
+<p data-start=""104"" data-end=""204"">Unleash your strength with a decadent blend of milk chocolate, crunchy praline, and biscuit notes.</p>
+<p data-start=""206"" data-end=""328"">Each serving delivers <strong data-start=""228"" data-end=""247"">24 g of protein</strong> to fuel muscle growth, support recovery, and cover your daily nutrition needs.</p>
+<p data-start=""330"" data-end=""467"">Smooth, easy to mix, and perfect for athletes, bodybuilders, and fitness enthusiasts who want a protein shake that tastes like dessert.</p>",IOGenix,"Food, Beverages & Tobacco > Food Items > Snack Foods","","Protein Powder, recovery",true,Title,Default Title,,,,,,,,,1500.0,shopify,deny,manual,29.95,49.50,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WheySublime_1.5kg_Jumanjix_cover_82cabb80-7482-41ea-8c2d-10588b8f40c1.jpg?v=1755789730,1,"",false,Whey Sublime 1.5kg – Jumanjix,"Enjoy Whey Sublime 1.5kg – Jumanjix. Chocolate, praline, and biscuit flavor with 24g of protein per serving to support muscle growth and recovery.",,,,,,,,,,,,,,,,,milk,,,high-protein,,,,,,,,,,,kg,,29.95,active
+whey-sublime-1-5-kg-jumanjix,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WheySublime_1.5kg_Jumanjix_description.png?v=1755789730,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whey-sublime-1-5-kg-milk-choc-boom,Whey Sublime 1.5 kg – Milk Choc Boom,"<p data-start=""84"" data-end=""126""><strong data-start=""84"" data-end=""124"">Whey Sublime 1.5 kg – Milk Choc Boom</strong></p>
+<p data-start=""128"" data-end=""203"">Boost muscle growth and recovery with a rich, indulgent chocolate flavor.</p>
+<p data-start=""205"" data-end=""352"">Each serving delivers <strong data-start=""227"" data-end=""246"">24 g of protein</strong> to support lean muscle development, enhance post-workout recovery, and meet your daily nutrition needs.</p>
+<p data-start=""354"" data-end=""488"">Smooth, easy to mix, and made for athletes, bodybuilders, and fitness enthusiasts who want a creamy, chocolate-packed protein shake.</p>",IOGenix,"Food, Beverages & Tobacco > Food Items > Snack Foods","","Protein Powder, recovery",true,Title,Default Title,,,,,,,,,1500.0,shopify,deny,manual,29.95,49.50,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WheySublime_1.5kg_MilkyChocBoom_cover_f909e938-1849-490b-82b2-e26b878982e4.jpg?v=1755790134,1,"",false,Whey Sublime 1.5kg – Milk Choc Boom,"Enjoy Whey Sublime 1.5kg – Milk Choc Boom. Provides 24g of protein per serving to support muscle growth, recovery, and performance.",,,,,,,,,,,,,,,,,milk,,,high-protein,,,,,,,,,,,kg,,29.95,active
+whey-sublime-1-5-kg-milk-choc-boom,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WheySublime_1.5kg_MilkyChocBoom_description_4e266587-fa18-4439-9e0c-da41df51912f.png?v=1755790134,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whey-sublime-1-5-kg-choco-milk-crunchy-bar,Whey Sublime 1.5 kg – Choco Milk Crunchy Bar,"<p data-start=""107"" data-end=""157""><strong data-start=""107"" data-end=""155"">Whey Sublime 1.5 kg – Choco Milk Crunchy Bar</strong></p>
+<p data-start=""159"" data-end=""231"">Boost your muscle growth and recovery with a smooth, indulgent flavor.</p>
+<p data-start=""233"" data-end=""383"">Each serving delivers <strong data-start=""255"" data-end=""287"">24 g of high-quality protein</strong> to support lean muscle development, enhance post-workout recovery, and fuel your daily needs.</p>
+<p data-start=""385"" data-end=""529"">Easy to mix, light on digestion, and made for athletes, bodybuilders, and fitness enthusiasts who want performance nutrition with great taste.</p>",IOGenix,"Food, Beverages & Tobacco > Food Items > Snack Foods","","Protein Powder, recovery",true,Title,Default Title,,,,,,,,,1500.0,shopify,deny,manual,29.95,49.50,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WheySublime_1.5kg_ChocoMilkCrunchyBar_cover.jpg?v=1755790622,1,"",false,,"Enjoy Whey Sublime 1.5 kg – Choco Milk Crunchy Bar. Provides 24g of protein per serving to support muscle growth, recovery, and performance.",,,,,,,,,,,,,,,,,milk,,,high-protein,,,,,,,,,,,kg,,29.95,active
+whey-sublime-1-5-kg-choco-milk-crunchy-bar,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WheySublime_1.5kg_ChocoMilkCrunchyBar_description_18815a60-e169-4d77-8fbe-c4604986517c.png?v=1755790622,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+protein-doughnut-70g-black-cookies-white-chocolate-high-protein-snack,Protein Doughnut 70g – Black Cookies White Chocolate | High-Protein Snack,"<p data-end=""424"" data-start=""307"">Indulge in a delicious treat without compromising your nutrition with the <strong data-end=""421"" data-start=""381"">Protein Doughnut 70g – Black Cookies White Chocolate</strong></p>
+<p data-end=""532"" data-start=""426"">Each doughnut <strong data-end=""469"" data-start=""440"">provides 8.5g of protein</strong> to support muscle growth, recovery, and daily protein needs.</p>
+<p data-end=""623"" data-start=""534"">Perfect for <strong data-end=""620"" data-start=""546"">athletes, fitness enthusiasts, and anyone craving a high-protein snack</strong>.</p>
+<p data-end=""644"" data-start=""625""><strong data-end=""642"" data-start=""625"">Key Benefits:</strong></p>
+<ul>
+<li data-start=""727"" data-end=""784"">
+<p data-start=""729"" data-end=""784""><strong data-start=""729"" data-end=""761"">8.5g of protein per doughnut</strong> to help fuel muscles</p>
+</li>
+<li data-start=""785"" data-end=""853"">
+<p data-start=""787"" data-end=""853"">Delicious <strong data-start=""797"" data-end=""821"">Black Cookies White Chocolate flavor</strong> that satisfies sweet cravings</p>
+</li>
+<li data-start=""854"" data-end=""916"">
+<p data-start=""856"" data-end=""916"">Convenient, ready-to-eat snack for <strong data-start=""891"" data-end=""914"">on-the-go nutrition</strong></p>
+</li>
+<li data-start=""917"" data-end=""957"">
+<p data-start=""919"" data-end=""957"">Supports <strong data-start=""928"" data-end=""955"">recovery after workouts</strong></p>
+</li>
+</ul>",IOGenix,"Food, Beverages & Tobacco > Food Items > Snack Foods","","Protein Doghnut, snack",true,Title,Default Title,,,,,,,,,70.0,shopify,deny,manual,0.92,1.99,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_ProteinDoghnut_BlackCookiesWhiteChoc_cover_fd723c1c-1913-4844-861c-537958b44ef6.jpg?v=1755790807,1,"",false,Protein Doughnut 70g – Black Cookies White Chocolate | Protein Snack,"A guilt-free treat, the Protein Doughnut 70g – Black Cookies White Chocolate, provides 8.5g of protein per doughnut to support muscle growth and recovery.",,,,,,,,,,,,,'8,,,,,,,high-protein,,,,,,,,,,,g,,1.30,active
+protein-doughnut-70g-black-cookies-white-chocolate-high-protein-snack,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_ProteinDoghnut_BlackCookiesWhiteChoc_description.png?v=1755790807,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+protein-doughnut-70g-black-cookies-high-protein-snack,Protein Doughnut 70g – Black Cookies Chocolate | High-Protein Snack,"<p data-end=""424"" data-start=""307"">Indulge in a delicious treat without compromising your nutrition with the <strong data-end=""421"" data-start=""381"">Protein Doughnut 70g – Black Cookies Chocolate</strong></p>
+<p data-end=""532"" data-start=""426"">Each doughnut <strong data-end=""469"" data-start=""440"">provides 8.5g of protein</strong> to support muscle growth, recovery, and daily protein needs.</p>
+<p data-end=""623"" data-start=""534"">Perfect for <strong data-end=""620"" data-start=""546"">athletes, fitness enthusiasts, and anyone craving a high-protein snack</strong>.</p>
+<p data-end=""644"" data-start=""625""><strong data-end=""642"" data-start=""625"">Key Benefits:</strong></p>
+<ul>
+<li data-start=""727"" data-end=""784"">
+<p data-start=""729"" data-end=""784""><strong data-start=""729"" data-end=""761"">8.5g of protein per doughnut</strong> to help fuel muscles</p>
+</li>
+<li data-start=""785"" data-end=""853"">
+<p data-start=""787"" data-end=""853"">Delicious <strong data-start=""797"" data-end=""821"">Black Cookies Chocolate flavor</strong> that satisfies sweet cravings</p>
+</li>
+<li data-start=""854"" data-end=""916"">
+<p data-start=""856"" data-end=""916"">Convenient, ready-to-eat snack for <strong data-start=""891"" data-end=""914"">on-the-go nutrition</strong></p>
+</li>
+<li data-start=""917"" data-end=""957"">
+<p data-start=""919"" data-end=""957"">Supports <strong data-start=""928"" data-end=""955"">recovery after workouts</strong></p>
+</li>
+</ul>",IOGenix,"Food, Beverages & Tobacco > Food Items > Snack Foods","",Protein Doghnut,true,Title,Default Title,,,,,,,,,70.0,shopify,deny,manual,0.92,1.99,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_ProteinDoghnut_BlackCookiesChoc_cover_51be1f5c-8e1c-4eee-b923-3097fded24ec.jpg?v=1755791021,1,"",false,Protein Doughnut 70g – Black Cookies | Tasty High-Protein Snack,Enjoy a guilt-free treat with the Protein Doughnut 70g – Black Cookies. Provides 8.5g of protein per doughnut to support muscle growth and recovery.,,,,,,,,,,,,,'8,,,,,,,high-protein,,,,,,,,,,,g,,1.30,active
+protein-doughnut-70g-black-cookies-high-protein-snack,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_ProteinDoghnut_BlackCookiesChoc_description.png?v=1755791021,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+protein-doughnut-70g-praline-white-high-protein-snack,Protein Doughnut 70g – Praline White | High-Protein Snack,"<p data-start=""307"" data-end=""420"">Indulge in a sweet treat without compromising your nutrition with the <strong data-start=""377"" data-end=""417"">Protein Doughnut 70g – Praline White</strong>.</p>
+<p data-start=""422"" data-end=""526"">Each doughnut <strong data-start=""436"" data-end=""463"">provides 8.5g of protein</strong> to support muscle growth, recovery, and daily protein needs.</p>
+<p data-start=""528"" data-end=""617"">Perfect for <strong data-start=""540"" data-end=""614"">athletes, fitness enthusiasts, and anyone craving a high-protein snack</strong>.</p>
+<p data-start=""619"" data-end=""638""><strong data-start=""619"" data-end=""636"">Key Benefits:</strong></p>
+<p data-start=""642"" data-end=""684""><strong data-start=""642"" data-end=""682"">Provides 8.5g of protein per doughnut</strong></p>
+<p data-start=""687"" data-end=""728"">Supports <strong data-start=""696"" data-end=""726"">muscle growth and recovery</strong></p>
+<p data-start=""731"" data-end=""767"">Delicious <strong data-start=""741"" data-end=""765"">Praline White flavor</strong></p>
+<p data-start=""770"" data-end=""818"">Convenient and ready-to-eat high-protein snack</p>",IOGenix,"Food, Beverages & Tobacco > Food Items > Snack Foods","",Protein Doghnut,true,Title,Default Title,,,,,,,,,70.0,shopify,deny,manual,0.92,1.99,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_ProteinDoghnut_Praline_WhiteChoc_cover_4777ba37-64b9-429b-bc12-44dbb4ced233.jpg?v=1755791050,1,"",false,Protein Doughnut 70g – Praline White | Tasty High-Protein Snack,Satisfy your sweet tooth with the Protein Doughnut 70g – Praline White. Provides 8.5g of protein per doughnut for muscle growth and recovery.,,,,,,,,,,,,,'8,,,,,,,high-protein,,,,,,,,,,,g,,1.30,active
+protein-doughnut-70g-praline-white-high-protein-snack,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_ProteinDoghnut_Praline_WhiteChoc_description.png?v=1755791050,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+io-creatine-300g-neutral-high-performance-creatine-powder,IO Creatine 300g – Neutral | High-Performance Creatine Powder,"<p data-start=""301"" data-end=""405"">Boost your strength, power, and workout performance with <strong data-start=""358"" data-end=""378"">IO Creatine 300g</strong> in a <strong data-start=""384"" data-end=""402"">Neutral flavor</strong>.</p>
+<p data-start=""407"" data-end=""520"">Each serving <strong data-start=""420"" data-end=""459"">provides 5g of creatine monohydrate</strong> to support explosive energy, endurance, and muscle growth.</p>
+<p data-start=""522"" data-end=""656"">Perfect for <strong data-start=""534"" data-end=""585"">athletes, bodybuilders, and fitness enthusiasts</strong> who prefer a flavor-neutral supplement to mix with shakes or drinks.</p>
+<p data-start=""658"" data-end=""677""><strong data-start=""658"" data-end=""675"">Key Benefits:</strong></p>
+<ul data-start=""679"" data-end=""882"">
+<li data-start=""679"" data-end=""722"">
+<p data-start=""681"" data-end=""722""><strong data-start=""681"" data-end=""720"">Provides 5g of creatine per serving</strong></p>
+</li>
+<li data-start=""723"" data-end=""770"">
+<p data-start=""725"" data-end=""770"">Supports <strong data-start=""734"" data-end=""768"">strength, power, and endurance</strong></p>
+</li>
+<li data-start=""771"" data-end=""814"">
+<p data-start=""773"" data-end=""814""><strong data-start=""773"" data-end=""791"">Neutral flavor</strong> for versatile mixing</p>
+</li>
+<li data-start=""815"" data-end=""882"">
+<p data-start=""817"" data-end=""882"">Mixes easily with water or your favorite pre/post-workout shake</p>
+</li>
+</ul>",IOGenix,Health & Beauty > Health Care > Fitness & Nutrition > Vitamins & Supplements > Creatine,"","diet:low-sugar, diet:vegan, format:powder, goal:performance, goal:pre-workout, goal:strength",true,Title,Default Title,,,,,,,,,300.0,shopify,deny,manual,10.66,29.99,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_IOCreatine_Neutral_cover_9d38b56c-a0ea-46b5-87a6-95e102f9c1f6.jpg?v=1755791095,1,"",false,IO Creatine 300g – Neutral | Boost Strength & Performance,"Enhance your workouts with IO Creatine 300g in Neutral flavor. Provides 5g of creatine per serving to improve strength, endurance, and muscle growth.",,,adult,,,,,,,,,,,,,adults,,,creatine,,,,,,,,,,,,g,,14.90,active
+io-creatine-300g-neutral-high-performance-creatine-powder,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_IOCreatine_Neutral_description_350efa04-df8b-4ae2-b64f-fe13abeb5b8a.png?v=1755791095,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+io-creatine-300g-watermelon-high-performance-creatine-powder,IO.Creatine 300g – Watermelon | High-Performance Creatine Powder,"<p data-start=""307"" data-end=""425"">Boost your strength, power, and workout performance with <strong data-start=""364"" data-end=""384"">IO Creatine 300g</strong> in a refreshing <strong data-start=""401"" data-end=""422"">Watermelon flavor</strong>.</p>
+<p data-start=""427"" data-end=""540"">Each serving <strong data-start=""440"" data-end=""479"">provides 5g of creatine monohydrate</strong> to support explosive energy, endurance, and muscle growth.</p>
+<p data-start=""542"" data-end=""645"">Perfect for <strong data-start=""554"" data-end=""605"">athletes, bodybuilders, and fitness enthusiasts</strong> looking to maximize training results.</p>
+<p data-start=""647"" data-end=""666""><strong data-start=""647"" data-end=""664"">Key Benefits:</strong></p>
+<ul data-start=""668"" data-end=""864"">
+<li data-start=""668"" data-end=""711"">
+<p data-start=""670"" data-end=""711""><strong data-start=""670"" data-end=""709"">Provides 5g of creatine per serving</strong></p>
+</li>
+<li data-start=""712"" data-end=""759"">
+<p data-start=""714"" data-end=""759"">Supports <strong data-start=""723"" data-end=""757"">strength, power, and endurance</strong></p>
+</li>
+<li data-start=""760"" data-end=""796"">
+<p data-start=""762"" data-end=""796"">Refreshing <strong data-start=""773"" data-end=""794"">Watermelon flavor</strong></p>
+</li>
+<li data-start=""797"" data-end=""864"">
+<p data-start=""799"" data-end=""864"">Mixes easily with water or your favorite pre/post-workout shake</p>
+</li>
+</ul>",IOGenix,Health & Beauty > Health Care > Fitness & Nutrition > Vitamins & Supplements > Creatine,"","creatine, Pre-Workout",true,Title,Default Title,,,,,,,,,300.0,shopify,deny,manual,10.66,29.99,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_IOCreatine_Watermelon_cover_a17c7d03-f9c3-48f8-b1df-ab2906b41db6.jpg?v=1755791117,1,"",false,IO Creatine 300g – Watermelon | Boost Strength & Performance,"Fuel your workouts with IO Creatine 300g in Watermelon flavor. Provides 5g of creatine per serving to enhance strength, endurance, and muscle growth.",,,adult,,,,,,,,,,,,,adults,,,creatine,,,,watermelon,,,,,,,,g,,14.90,active
+io-creatine-300g-watermelon-high-performance-creatine-powder,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_IOCreatine_Watermelon_description.png?v=1755791117,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whey-80-professional-500g-choco-milk-bar,Whey 80 Professional 500g – Choco Milk Bar,"<p data-start=""319"" data-end=""463"">Boost your muscle growth and recovery with this <strong data-start=""367"" data-end=""419"">high-quality Whey 80 Professional protein powder</strong> in a delicious <strong data-start=""435"" data-end=""460"">Choco Milk Bar flavor</strong>.</p>
+<p data-start=""465"" data-end=""591"">Each serving <strong data-start=""478"" data-end=""505"">provides 24g of protein</strong> to support lean muscle development, post-workout recovery, and daily protein needs.</p>
+<p data-start=""593"" data-end=""725"">Perfect for <strong data-start=""605"" data-end=""656"">athletes, bodybuilders, and fitness enthusiasts</strong>. This protein shake mixes easily and tastes indulgently delicious.</p>
+<p data-start=""727"" data-end=""746""><strong data-start=""727"" data-end=""744"">Key Benefits:</strong></p>
+<ul data-start=""748"" data-end=""902"">
+<li data-start=""748"" data-end=""791"">
+<p data-start=""750"" data-end=""791""><strong data-start=""750"" data-end=""789"">Provides 24g of protein per serving</strong></p>
+</li>
+<li data-start=""792"" data-end=""835"">
+<p data-start=""794"" data-end=""835"">Supports <strong data-start=""803"" data-end=""833"">muscle growth and recovery</strong></p>
+</li>
+<li data-start=""836"" data-end=""875"">
+<p data-start=""838"" data-end=""875"">Delicious <strong data-start=""848"" data-end=""873"">Choco Milk Bar flavor</strong></p>
+</li>
+<li data-start=""876"" data-end=""902"">
+<p data-start=""878"" data-end=""902"">Easy to mix and digest</p>
+</li>
+</ul>",IOGenix,Health & Beauty > Health Care > Fitness & Nutrition > Vitamins & Supplements > Protein Supplements,"","Protein Powder, recovery",true,Title,Default Title,,,,,,,,,500.0,shopify,deny,manual,10.66,22.50,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WHEY80PROFESSIONAL500G_ChocoMilkBar_cover_6eca0aa4-4797-4403-b540-f71d98865400.jpg?v=1755791254,1,"",false,Whey 80 Professional 500g – Choco Milk Bar | Protein for Muscle,Enjoy Choco Milk Bar flavor while building lean muscle. Whey 80 Professional 500g provides 24g of protein per serving for recovery and performance.,,,adult,,,,,,,,,,,,,adults,,,whey-protein,high-protein,,,,protein,,,,,,,kg,,10.66,active
+whey-80-professional-500g-choco-milk-bar,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WHEY80PROFESSIONAL500G_ChocoMilkBar_description.jpg?v=1755791254,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whey-80-professional-500g-red-velvet,Whey 80 Professional 500g – Red Velvet,"<p data-start=""311"" data-end=""446"">Boost your muscle growth and recovery with this <strong data-start=""359"" data-end=""411"">high-quality Whey 80 Professional protein powder</strong> in a rich <strong data-start=""422"" data-end=""443"">Red Velvet flavor</strong>.</p>
+<p data-start=""448"" data-end=""574"">Each serving <strong data-start=""461"" data-end=""488"">provides 24g of protein</strong> to support lean muscle development, post-workout recovery, and daily protein needs.</p>
+<p data-start=""576"" data-end=""708"">Perfect for <strong data-start=""588"" data-end=""639"">athletes, bodybuilders, and fitness enthusiasts</strong>. This protein shake mixes easily and tastes indulgently delicious.</p>
+<p data-start=""710"" data-end=""729""><strong data-start=""710"" data-end=""727"">Key Benefits:</strong></p>
+<ul data-start=""731"" data-end=""876"">
+<li data-start=""731"" data-end=""774"">
+<p data-start=""733"" data-end=""774""><strong data-start=""733"" data-end=""772"">Provides 24g of protein per serving</strong></p>
+</li>
+<li data-start=""775"" data-end=""818"">
+<p data-start=""777"" data-end=""818"">Supports <strong data-start=""786"" data-end=""816"">muscle growth and recovery</strong></p>
+</li>
+<li data-start=""819"" data-end=""849"">
+<p data-start=""821"" data-end=""849"">Rich <strong data-start=""826"" data-end=""847"">Red Velvet flavor</strong></p>
+</li>
+<li data-start=""850"" data-end=""876"">
+<p data-start=""852"" data-end=""876"">Easy to mix and digest</p>
+</li>
+</ul>",IOGenix,Health & Beauty > Health Care > Fitness & Nutrition > Vitamins & Supplements > Protein Supplements,"","Protein Powder, recovery",true,Title,Default Title,,,,,,,,,500.0,shopify,deny,manual,10.66,22.50,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WHEY80PROFESSIONAL500G_RedVelvet_cover_705fb48a-afe8-4e93-861a-336f9583db98.jpg?v=1755791281,1,"",false,Whey 80 Professional 500g – Red Velvet | Protein for Muscle,Indulge in Red Velvet flavor while building lean muscle. Whey 80 Professional 500g provides 24g of protein per serving for recovery and performance.,,,adult,,,,,,,,,,,,,adults,,,whey-protein,high-protein,,,,protein,,,,,,,kg,,10.66,active
+whey-80-professional-500g-red-velvet,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WHEY80PROFESSIONAL500G_RedVelvet_description.jpg?v=1755791281,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whey-80-professional-500-g-vanilla-coconut-cake,Whey 80 Professional 500 g – Vanilla Coconut Cake,"<p data-start=""337"" data-end=""483"">Boost your muscle growth and recovery with this <strong data-start=""385"" data-end=""437"">high-quality Whey 80 Professional protein powder</strong> in a sweet <strong data-start=""449"" data-end=""480"">Vanilla Coconut Cake flavor</strong>.</p>
+<p data-start=""485"" data-end=""612"">Each serving delivers <strong data-start=""507"" data-end=""526"">24g of protein</strong> to support lean muscle development, post-workout recovery, and daily protein needs.</p>
+<p data-start=""614"" data-end=""746"">Perfect for <strong data-start=""626"" data-end=""677"">athletes, bodybuilders, and fitness enthusiasts</strong>. This protein shake mixes easily and tastes delicious.</p>
+<p data-start=""748"" data-end=""767""><strong data-start=""748"" data-end=""765"">Key Benefits:</strong></p>
+<ul data-start=""769"" data-end=""914"">
+<li data-start=""769"" data-end=""801"">
+<p data-start=""771"" data-end=""801""><strong data-start=""771"" data-end=""799"">24g of protein per serving</strong></p>
+</li>
+<li data-start=""802"" data-end=""845"">
+<p data-start=""804"" data-end=""845"">Supports <strong data-start=""813"" data-end=""843"">muscle growth and recovery</strong></p>
+</li>
+<li data-start=""846"" data-end=""887"">
+<p data-start=""848"" data-end=""887"">Sweet <strong data-start=""854"" data-end=""885"">Vanilla Coconut Cake flavor</strong></p>
+</li>
+<li data-start=""888"" data-end=""914"">
+<p data-start=""890"" data-end=""914"">Easy to mix and digest</p>
+</li>
+</ul>",IOGenix,Health & Beauty > Health Care > Fitness & Nutrition > Vitamins & Supplements > Protein Supplements,"","Protein Powder, recovery",true,Title,Default Title,,,,,,,,,500.0,shopify,deny,manual,10.66,22.50,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WHEY80PROFESSIONAL500G_VanillaCoconutCake_cover_fe75b0c5-baff-4d92-95b0-38ab652036a8.jpg?v=1755791306,1,"",false,Whey 80 Professional 500g – Vanilla Coconut Cake | Protein for Muscle,Enjoy Vanilla Coconut Cake flavor while building lean muscle. Whey 80 Professional 500g provides 24g of protein per serving for recovery and performance.,,,adult,,,,,,,,,,,,,adults,,,whey-protein,high-protein,,,,protein,,,,,,,kg,,10.66,active
+whey-80-professional-500-g-vanilla-coconut-cake,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WHEY80PROFESSIONAL500G_VanillaCoconutCake_description.jpg?v=1755791306,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whey-80-professional-500-g-pistachio-ice-cream,Whey 80 Professional 500 g – Pistachio Ice Cream,"<p data-start=""325"" data-end=""465"">Boost your muscle growth and recovery with this <strong data-start=""373"" data-end=""425"">high-quality Whey 80 Professional protein powder</strong> in a creamy <strong data-start=""438"" data-end=""462"">Pistachio Ice Cream flavor</strong>.</p>
+<p data-start=""467"" data-end=""594"">Each serving delivers <strong data-start=""489"" data-end=""508"">24 g of protein</strong> to support lean muscle development, post-workout recovery, and daily protein needs.</p>
+<p data-start=""596"" data-end=""728"">Perfect for <strong data-start=""608"" data-end=""659"">athletes, bodybuilders, and fitness enthusiasts</strong>. This protein shake mixes easily and tastes indulgently delicious.</p>
+<p data-start=""730"" data-end=""749""><strong data-start=""730"" data-end=""747"">Key Benefits:</strong></p>
+<ul data-start=""751"" data-end=""890"">
+<li data-start=""751"" data-end=""783"">
+<p data-start=""753"" data-end=""783""><strong data-start=""753"" data-end=""781"">23 g protein per serving</strong></p>
+</li>
+<li data-start=""784"" data-end=""827"">
+<p data-start=""786"" data-end=""827"">Supports <strong data-start=""795"" data-end=""825"">muscle growth and recovery</strong></p>
+</li>
+<li data-start=""828"" data-end=""863"">
+<p data-start=""830"" data-end=""863"">Creamy <strong data-start=""837"" data-end=""861"">Pistachio Ice Cream flavor</strong></p>
+</li>
+<li data-start=""864"" data-end=""890"">
+<p data-start=""866"" data-end=""890"">Easy to mix and digest</p>
+</li>
+</ul>",IOGenix,Health & Beauty > Health Care > Fitness & Nutrition > Vitamins & Supplements > Protein Supplements,"","Protein Powder, recovery",true,Title,Default Title,,,,,,,,,0.0,shopify,deny,manual,10.66,22.50,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WHEY80PROFESSIONAL500G_PistachioIceCream_cover_573bb276-fa25-4bd8-99d6-44af674f95f6.jpg?v=1755791334,1,"",false,,Treat yourself to Pistachio Ice Cream flavor while building muscle. Whey 80 Professional 500 g provides 24g of protein per serving for recovery and performance.,,,adult,,,,,,,,,,,,,adults,,,whey-protein,high-protein,,,,protein,,,,,,,kg,,10.66,active
+whey-80-professional-500-g-pistachio-ice-cream,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WHEY80PROFESSIONAL500G_PistachioIceCream_description.png?v=1755791334,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whey-80-professional-1-kg-rings-white-chocolate,Whey 80 Professional 1 kg – Rings White Chocolate,"<p data-start=""128"" data-end=""275"">Boost your muscle growth and recovery with this <strong data-start=""176"" data-end=""228"">high-quality Whey 80 Professional protein powder</strong> in a sweet <strong data-start=""240"" data-end=""272"">Rings White Chocolate flavor</strong>.</p>
+<p data-start=""277"" data-end=""404"">Each serving delivers <strong data-start=""299"" data-end=""318"">24 g of protein</strong> to support lean muscle development, post-workout recovery, and daily protein needs.</p>
+<p data-start=""406"" data-end=""535"">Perfect for <strong data-start=""418"" data-end=""469"">athletes, bodybuilders, and fitness enthusiasts</strong>. This protein shake mixes easily and tastes deliciously creamy.</p>
+<p data-start=""537"" data-end=""556""><strong data-start=""537"" data-end=""554"">Key Benefits:</strong></p>
+<ul data-start=""558"" data-end=""704"">
+<li data-start=""558"" data-end=""590"">
+<p data-start=""560"" data-end=""590""><strong data-start=""560"" data-end=""588"">24 g protein per serving</strong></p>
+</li>
+<li data-start=""591"" data-end=""634"">
+<p data-start=""593"" data-end=""634"">Supports <strong data-start=""602"" data-end=""632"">muscle growth and recovery</strong></p>
+</li>
+<li data-start=""635"" data-end=""677"">
+<p data-start=""637"" data-end=""677"">Sweet <strong data-start=""643"" data-end=""675"">Rings White Chocolate flavor</strong></p>
+</li>
+<li data-start=""678"" data-end=""704"">
+<p data-start=""680"" data-end=""704"">Easy to mix and digest</p>
+</li>
+</ul>",IOGenix,Health & Beauty > Health Care > Fitness & Nutrition > Vitamins & Supplements > Protein Supplements,"","Protein Powder, recovery",true,Title,Default Title,,,,,,,,,1000.0,shopify,deny,manual,22.70,39.99,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WHEY80PROFESSIONAL1KG_RingsWhiteChocolate_cover.jpg?v=1755791458,1,"",false,Whey 80 Professional 1 kg – Rings White Chocolate | High-Protein Shake,Boost muscle growth with Whey 80 Professional 1 kg in Rings White Chocolate flavor. 24 g protein per serving for recovery and lean muscle support.,,,adult,,,,,,,,,,,,,adults,,,whey-protein,,,,chocolate,protein,,,,,,,kg,,22.71,active
+whey-80-professional-1-kg-rings-white-chocolate,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WHEY80PROFESSIONAL1KG_RingsWhiteChocolate_description.png?v=1755791458,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whey-80-professional-1-kg-original-black-cookies,Whey 80 Professional 1 kg – Original Black Cookies,"<p data-start=""129"" data-end=""279"">Boost your muscle growth and recovery with this <strong data-start=""177"" data-end=""229"">high-quality Whey 80 Professional protein powder</strong> in a crunchy <strong data-start=""243"" data-end=""276"">Original Black Cookies flavor</strong>.</p>
+<p data-start=""281"" data-end=""408"">Each serving delivers <strong data-start=""303"" data-end=""322"">24 g of protein</strong> to support lean muscle development, post-workout recovery, and daily protein needs.</p>
+<p data-start=""410"" data-end=""543"">Perfect for <strong data-start=""422"" data-end=""473"">athletes, bodybuilders, and fitness enthusiasts</strong>. This protein shake mixes easily and tastes irresistibly delicious.</p>
+<p data-start=""545"" data-end=""564""><strong data-start=""545"" data-end=""562"">Key Benefits:</strong></p>
+<ul data-start=""566"" data-end=""715"">
+<li data-start=""566"" data-end=""598"">
+<p data-start=""568"" data-end=""598""><strong data-start=""568"" data-end=""596"">24 g protein per serving</strong></p>
+</li>
+<li data-start=""599"" data-end=""642"">
+<p data-start=""601"" data-end=""642"">Supports <strong data-start=""610"" data-end=""640"">muscle growth and recovery</strong></p>
+</li>
+<li data-start=""643"" data-end=""688"">
+<p data-start=""645"" data-end=""688"">Crunchy <strong data-start=""653"" data-end=""686"">Original Black Cookies flavor</strong></p>
+</li>
+<li data-start=""689"" data-end=""715"">
+<p data-start=""691"" data-end=""715"">Easy to mix and digest</p>
+</li>
+</ul>",IOGenix,Health & Beauty > Health Care > Fitness & Nutrition > Vitamins & Supplements > Protein Supplements,"","Protein Powder, recovery",true,Title,Default Title,,,,,,,,,1000.0,shopify,deny,manual,22.70,39.99,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WHEY80PROFESSIONAL1KG_BlackCookies_cover.jpg?v=1755791491,1,"",false,Whey 80 Professional 1 kg – Original Black Cookies | High-Protein Shake,Boost lean muscle with Whey 80 Professional 1 kg in Original Black Cookies flavor. 24 g protein per serving for recovery and performance.,,,adult,,,,,,,,,,,,,adults,,,whey-protein,,,,chocolate,protein,,,,,,,kg,,22.71,active
+whey-80-professional-1-kg-original-black-cookies,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WHEY_80_PROFESSIONAL_1_KG_Rocher_description.png?v=1755791491,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whey-80-professional-1-kg-rocher,Whey 80 Professional 1 kg – Rocher,"<p data-end=""261"" data-start=""120"">Boost your muscle growth and recovery with this <strong data-end=""220"" data-start=""168"">high-quality Whey 80 Professional protein powder</strong> in a rich <strong data-end=""258"" data-start=""231"">Rocher chocolate flavor</strong>.</p>
+<p data-end=""390"" data-start=""263"">Each serving delivers <strong data-end=""304"" data-start=""285"">24 g of protein</strong> to support lean muscle development, post-workout recovery, and daily protein needs.</p>
+<p data-end=""524"" data-start=""392"">Perfect for <strong data-end=""455"" data-start=""404"">athletes, bodybuilders, and fitness enthusiasts</strong>. This protein shake mixes easily and tastes indulgently delicious.</p>
+<p data-end=""545"" data-start=""526""><strong data-end=""543"" data-start=""526"">Key Benefits:</strong></p>
+<ul data-end=""687"" data-start=""547"">
+<li data-end=""579"" data-start=""547"">
+<p data-end=""579"" data-start=""549""><strong data-end=""577"" data-start=""549"">24 g protein per serving</strong></p>
+</li>
+<li data-end=""623"" data-start=""580"">
+<p data-end=""623"" data-start=""582"">Supports <strong data-end=""621"" data-start=""591"">muscle growth and recovery</strong></p>
+</li>
+<li data-end=""660"" data-start=""624"">
+<p data-end=""660"" data-start=""626""><strong data-end=""658"" data-start=""631"">Rocher chocolate flavor</strong></p>
+</li>
+<li data-end=""687"" data-start=""661"">
+<p data-end=""687"" data-start=""663"">Easy to mix and digest</p>
+</li>
+</ul>",IOGenix,Health & Beauty > Health Care > Fitness & Nutrition > Vitamins & Supplements > Protein Supplements,"","Protein Powder, recovery",true,Title,Default Title,,,,,,,,,1000.0,shopify,deny,manual,22.70,39.99,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WHEY80PROFESSIONAL1KG_Rocher_cover.jpg?v=1755791525,1,"",false,Whey 80 Professional 1 kg – Rocher | High-Protein Shake,Support muscle growth with Whey 80 Professional 1 kg in Rocher chocolate flavor. 24 g protein per serving for post-workout recovery.,,,adult,,,,,,,,,,,,,adults,,,whey-protein,,,,chocolate,protein,,,,,,,kg,,22.71,active
+whey-80-professional-1-kg-rocher,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WHEY80PROFESSIONAL1KG_Rocher_description.png?v=1755791525,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whey-80-professional-1-kg-rice-cream,Whey 80 Professional 1 kg – Rice Cream,"<p data-start=""137"" data-end=""274"">Boost your muscle growth and recovery with this <strong data-start=""185"" data-end=""237"">high-quality Whey 80 Professional protein powder</strong> in a delicious <strong data-start=""250"" data-end=""271"">Rice Cream </strong>flavor.</p>
+<p data-start=""276"" data-end=""403"">Each serving delivers <strong data-start=""298"" data-end=""317"">24 g of protein</strong> to support lean muscle development, post-workout recovery, and daily protein needs.</p>
+<p data-start=""405"" data-end=""534"">Perfect for <strong data-start=""417"" data-end=""468"">athletes, bodybuilders, and fitness enthusiasts</strong>. This protein shake mixes easily and tastes deliciously smooth.</p>
+<p data-start=""536"" data-end=""555""><strong data-start=""536"" data-end=""553"">Key Benefits:</strong></p>
+<ul data-start=""557"" data-end=""693"">
+<li data-start=""557"" data-end=""589"">
+<p data-start=""559"" data-end=""589""><strong data-start=""559"" data-end=""587"">24 g protein per serving</strong></p>
+</li>
+<li data-start=""590"" data-end=""633"">
+<p data-start=""592"" data-end=""633"">Supports <strong data-start=""601"" data-end=""631"">muscle growth and recovery</strong></p>
+</li>
+<li data-start=""634"" data-end=""666"">
+<p data-start=""636"" data-end=""666""><strong data-start=""643"" data-end=""664"">Rice Cream flavor</strong></p>
+</li>
+<li data-start=""667"" data-end=""693"">
+<p data-start=""669"" data-end=""693"">Easy to mix and digest</p>
+</li>
+</ul>",IOGenix,Health & Beauty > Health Care > Fitness & Nutrition > Vitamins & Supplements > Protein Supplements,"","Protein Powder, recovery",true,Title,Default Title,,,,,,,,,1000.0,shopify,deny,manual,22.70,39.99,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_IsolateProfessional_1kg_CremaRicaCookies_cover_00d1899b-7348-43b7-97a7-99dc39bffd6f.jpg?v=1755791640,1,"",false,Whey 80 Professional 1 kg – Rice Cream | High-Protein Shake,Fuel your workouts with Whey 80 Professional 1 kg in Rice Cream flavor. 24 g protein per serving for muscle growth and recovery.,,,adult,,,,,,,,,,,,,adults,,,whey-protein,,,,chocolate,protein,,,,,,,kg,,22.71,active
+whey-80-professional-1-kg-rice-cream,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_IsolateProfessional_1kg_CremaRicaCookies_description.png?v=1755791640,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whey-80-professional-1-kg-chokokrac,Whey 80 Professional 1 kg – Chokokrac,"<p data-start=""190"" data-end=""649"">Boost your muscle growth and recovery with this high-quality whey protein powder in a delicious <strong data-start=""309"" data-end=""339"">Chokokrac chocolate flavor</strong>. <br></p>
+<p data-start=""190"" data-end=""649"">Each serving delivers <strong data-start=""363"" data-end=""382"">24 g of protein</strong> to support lean muscle development, post-workout recovery, and daily protein needs.</p>
+<p data-start=""190"" data-end=""649"">Perfect for <strong data-start=""479"" data-end=""530"">athletes, bodybuilders, and fitness enthusiasts</strong>, this protein shake mixes easily and tastes amazing. Take your training to the next level with Whey 80 Professional.</p>
+<p data-start=""651"" data-end=""670""><strong data-start=""651"" data-end=""668"">Key Benefits:</strong></p>
+<ul data-start=""671"" data-end=""807"">
+<li data-start=""671"" data-end=""699"">
+<p data-start=""673"" data-end=""699"">24 g protein per serving</p>
+</li>
+<li data-start=""700"" data-end=""739"">
+<p data-start=""702"" data-end=""739"">Supports muscle growth and recovery</p>
+</li>
+<li data-start=""740"" data-end=""780"">
+<p data-start=""742"" data-end=""780"">Delicious Chokokrac chocolate flavor</p>
+</li>
+<li data-start=""781"" data-end=""807"">
+<p data-start=""783"" data-end=""807"">Easy to mix and digest</p>
+</li>
+</ul>",IOGenix,Health & Beauty > Health Care > Fitness & Nutrition > Vitamins & Supplements > Protein Supplements,"","Protein Powder, recovery",true,Title,Default Title,,,,,,,,,1000.0,shopify,deny,manual,22.70,39.99,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0940/3557/5114/files/7E3CE828-4714-42AF-8FC0-6AC942EFB940.jpg?v=1755682047,1,"",false,Whey 80 Professional 1 kg – Chokokrac | High-Protein Shake,Boost muscle growth with Whey 80 Professional 1 kg in Chokokrac flavor. 24 g protein per serving for recovery and lean muscle support.,,,adult,,,,,,,,,,,,,adults,,,whey-protein,,,,chocolate,protein,,,,,,,kg,,22.71,active
+whey-80-professional-1-kg-chokokrac,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/B114CB6A-90DE-481E-A8F2-73D802446D2C.jpg?v=1755682047,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+whey-80-professional-1-kg-chokokrac,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/IO.Genix_WHEY80PROFESSIONAL1KG_Chokokrac_description.png?v=1755682047,3,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+weider-protein-cookie-american-cookie-dough,Weider Protein Cookie – American Cookie Dough,"<p data-start=""139"" data-end=""465"">Satisfy your cravings with the American Cookie Dough from Weider — a protein-packed treat delivering 22g of plant-based protein per cookie. Made with wholesome ingredients, this cookie offers a rich, classic flavor and a chewy texture that makes it perfect for refueling after workouts or anytime you need a tasty protein boost.</p>
+<p data-start=""467"" data-end=""592"">Vegan-friendly and free from artificial sweeteners, it’s the ideal snack for anyone who wants great taste without compromise.</p>",Weider,"Food, Beverages & Tobacco > Food Items > Bakery > Cookies",Protein Cookie,"Protein Cookie, snack",true,Title,Default Title,,,,,,,,,90.0,shopify,deny,manual,1.90,2.90,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Cookie_American_Cookie_Dough_cover.png?v=1756215234,1,"",false,,,2229,,,,,,,,,,,,'22,,,,,,,high-protein; vegan,,high-protein; snacking,cookie-dough,,,,,,,,g,,1.90,active
+weider-protein-cookie-american-cookie-dough,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Cookie_American_Cookie_Dough_2.jpg?v=1754660707,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+weider-protein-cookie-double-choco-chip,Weider Protein Cookie – Double Choco Chip,"<p data-start=""176"" data-end=""403"">Enjoy a delicious, protein-packed snack with Weider’s Double Choco Chip Protein Cookie. Each cookie delivers 22g of plant-based protein to support muscle growth and recovery, making it perfect for fueling your active lifestyle.</p>
+<p data-start=""405"" data-end=""612"">Made with quality ingredients, this vegan cookie combines rich chocolate chunks with a soft, satisfying texture. Whether you need a post-workout boost or a tasty snack on the go, this cookie has you covered.</p>",Weider,"Food, Beverages & Tobacco > Food Items > Bakery > Cookies",Protein Bar,"Protein Cookie, snack",true,Title,Default Title,,,,,,,,,90.0,shopify,deny,manual,1.90,2.90,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Cookie_Double_Chocolate_cover.png?v=1756215485,1,"",false,,,2229,,,,,,,,,,,,'22,,,,,,,high-protein; vegan,,high-protein; snacking,chocolate,,,,,,,,g,,1.90,active
+weider-protein-cookie-double-choco-chip,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Cookie_DoubleChocolate_2.jpg?v=1756215485,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+weider-40-protein-bar-peanut-caramel,Weider 40% Protein Bar – Peanut Caramel,"<p data-start=""98"" data-end=""281"">The <strong data-start=""102"" data-end=""138"">40% PROTEIN BAR – Peanut Caramel</strong> packs serious protein power with the perfect balance of carbs and fats—ideal for fueling your post-workout gains or powering through your day.</p>
+<p data-start=""283"" data-end=""501"">Loaded with premium egg white and dairy proteins for maximum muscle support, this bar hits the spot with rich peanut and caramel flavors wrapped in a smooth coating. It’s the tasty fuel your body needs, no compromises.</p>
+<p data-start=""503"" data-end=""590"">Push harder, recover faster, and snack smarter with the Peanut Caramel 40% PROTEIN BAR.</p>",Weider,Health & Beauty > Health Care > Fitness & Nutrition > Nutrition Bars,Protein Bar,"protein bar, snack",true,Title,Default Title,,,,,,,,,50.0,shopify,deny,manual,1.70,2.80,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/40_protein_Peanut_Caramel_cover.png?v=1756215176,1,"",false,,,,,,,,,,,,,,,'20,,,,,,,high-protein,,high-protein; snacking,caramel; peanut,,,,,,,,g,,1.72,active
+weider-40-protein-bar-peanut-caramel,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/40_protein_PeanutCaramel_description.png?v=1756215176,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+weider-40-protein-bar-stracciatella,Weider 40% Protein Bar – Stracciatella,"<p data-start=""95"" data-end=""312"">The <strong data-start=""99"" data-end=""134"">40% PROTEIN BAR – Stracciatella</strong> offers a high protein content combined with balanced amounts of carbohydrates and fats, making it an ideal option for a post-workout meal or a nutritious snack between sessions.</p>
+<p data-start=""314"" data-end=""562"">Crafted with premium protein sources—egg white and dairy proteins—this bar delivers the highest biological value. The rich stracciatella flavor is complemented by a smooth coating that adds a delicious touch, perfectly blending taste and nutrition.</p>
+<p data-start=""564"" data-end=""746"">For those committed to their diet and training, the Stracciatella 40% PROTEIN BAR supports muscle recovery and helps you get the most out of your workouts without sacrificing flavor.</p>",Weider,Health & Beauty > Health Care > Fitness & Nutrition > Nutrition Bars,Protein Bar,"protein bar, snack",true,Title,Default Title,,,,,,,,,50.0,shopify,deny,manual,1.70,2.80,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/40_protein_Stracciatella_cover_0ba0d418-3a70-4e4c-ba91-8072e5170aad.png?v=1756215212,1,"",false,,,,,,,,,,,,,,,'20,,,,,,,high-protein,,high-protein; snacking,stracciatella,,,,,,,,g,,1.72,active
+weider-40-protein-bar-stracciatella,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/40_protein_Stracciatella_description.png?v=1756215212,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+weider-32-protein-bar-cookies-cream,Weider 32% Protein Bar – Cookies & Cream,"<p data-start=""89"" data-end=""312"">The <strong data-start=""93"" data-end=""132"">32% PROTEIN BAR – Cookies and Cream</strong> combines a high protein content with moderate amounts of carbohydrates and fats, making it an excellent choice for a post-workout meal or a satisfying protein snack between meals.</p>
+<p data-start=""314"" data-end=""579"">This bar is made with premium sources of protein—egg white and dairy proteins—to ensure the highest biological value. The delicious cookies and cream flavor is enhanced by a thin coating of smooth milk chocolate, delivering a perfect balance of taste and nutrition.</p>
+<p data-start=""581"" data-end=""740"">If you’re focused on your diet and training hard, the Cookies and Cream 32% PROTEIN BAR helps you maximize your workout results without compromising on flavor.</p>",Weider,Health & Beauty > Health Care > Fitness & Nutrition > Nutrition Bars,Protein Bar,"protein bar, snack",true,Title,Default Title,,,,,,,,,60.0,shopify,deny,manual,1.60,2.70,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/32_protein_Cookies_Cream_cover_06aa7a1e-50d1-45fb-882c-f3b9219bb21d.png?v=1756215114,1,"",false,,,,,,,,,,,,,,,'19,,,,,,,high-protein,,high-protein; snacking,coconut,,,,,,,,g,,1.66,active
+weider-32-protein-bar-cookies-cream,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/32_protein_cookies_cream_description.png?v=1756215114,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+weider-32-protein-bar-coconut,Weider 32% Protein Bar – Banana,"<p data-start=""39"" data-end=""340"">The <strong data-start=""43"" data-end=""69"">Weider 32% Protein Bar</strong> combines high-quality nutrition with an irresistible banana flavor. With a <strong data-start=""145"" data-end=""168"">32% protein content</strong> and balanced levels of carbohydrates and fats, it’s the ideal choice to <strong data-start=""241"" data-end=""283"">support muscle recovery after training</strong> or to enjoy as a <strong data-start=""301"" data-end=""337"">protein-rich snack between meals</strong>.</p>
+<p data-start=""342"" data-end=""539"">Crafted using <strong data-start=""356"" data-end=""386"">premium sources of protein</strong>—including <strong data-start=""397"" data-end=""429"">egg white and dairy proteins</strong>—this bar delivers <strong data-start=""448"" data-end=""480"">exceptional biological value</strong> to help your body rebuild and maintain lean muscle mass.</p>
+<p data-start=""541"" data-end=""702"">Each bar is coated with a <strong data-start=""567"" data-end=""601"">smooth layer of milk chocolate</strong>, perfectly complementing the natural banana taste for a <strong data-start=""658"" data-end=""688"">delicious, satisfying bite</strong> every time.</p>
+<p data-start=""704"" data-end=""861"" data-is-last-node="""" data-is-only-node="""">If you’re serious about your fitness and nutrition, the <strong data-start=""760"" data-end=""795"">Weider 32% Protein Bar – Banana</strong> is the perfect partner to <strong data-start=""822"" data-end=""860"">fuel your performance and recovery</strong>.</p>",Weider,Health & Beauty > Health Care > Fitness & Nutrition > Nutrition Bars,Protein Bar,"protein bar, snack",true,Title,Default Title,,,,,,,,,60.0,shopify,deny,manual,1.60,2.70,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0940/3557/5114/files/weider_32_banana.avif?v=1762270345,1,"",false,,,,,,,,,,,,,,,'19,,,,,,,high-protein,,high-protein; snacking,coconut,,,,,,,,g,,1.66,active
+weider-32-protein-bar-coconut,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/32_protein_coconut_description.png?v=1762270345,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+barebells-lemon-cheesecake,Barebells | Lemon Cheesecake,"<div class=""accordion border-top border-bottom"">
+<div data-binding=""expand-accordion-container"" aria-labelledby=""acc-information-223383"" role=""tabpanel"" class=""height-0 accordion__content"" id=""acc-information-223383"">
+<div class=""pb-4 accordion__content-inner"">
+<p data-start=""0"" data-end=""147"">Lemon Cheesecake brings a zesty twist to indulgence — tangy lemon meets creamy cheesecake in a bar that tastes like dessert but performs like fuel.</p>
+<p data-start=""149"" data-end=""299"" data-is-last-node="""" data-is-only-node="""">As one of Barebells’ standout flavors, it delivers 20 grams of protein and no added sugar*, making it a refreshing favorite for fans around the globe.</p>
+</div>
+</div>
+</div>",Barebells,Health & Beauty,"","protein bar, snack",true,Title,Default Title,,,,,,,,,55.0,shopify,deny,manual,1.60,2.60,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Barebells_lemon_cheese.png?v=1756214987,1,"",false,,,,,,,,,,,,,,,,,,,,,,high-protein; no-added-msg; no-artificial-flavors; no-artificial-sweeteners,,,,,,,,,,,g,,1.64,active
+barebells-lemon-cheesecake,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Barebells_LemonCheesecake_Description.jpg?v=1756214987,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+barebells-cookies-cream,Barebells | Cookies & Cream,"<div class=""accordion border-top border-bottom"">
+<div data-binding=""expand-accordion-container"" aria-labelledby=""acc-information-223383"" role=""tabpanel"" class=""height-0 accordion__content"" id=""acc-information-223383"">
+<div class=""pb-4 accordion__content-inner"">
+<p data-start=""0"" data-end=""198"">Cookies &amp; Cream is Barebells’ tribute to a dessert classic — rich, creamy, and packed with crunch in every bite. It’s everything you love about cookies and cream, reimagined as a high-protein snack.</p>
+<p data-start=""200"" data-end=""337"" data-is-last-node="""" data-is-only-node="""">With 20 grams of protein and no added sugar*, it’s no wonder this fan favorite continues to win hearts (and taste buds) around the world.</p>
+</div>
+</div>
+</div>",Barebells,Health & Beauty,"","protein bar, snack",true,Title,Default Title,,,,,,,,,55.0,shopify,deny,manual,1.60,2.60,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Barebells_cookies_cream.png?v=1756214927,1,"",false,,,,,,,,,,,,,,,,,,,,,,high-protein; no-added-msg; no-artificial-flavors; no-artificial-sweeteners,,,,,,,,,,,g,,1.64,active
+barebells-cookies-cream,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Barebells___Cookies_Cream___Description.jpg?v=1756214927,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+barebells-salty-peanut,Barebells | Salty Peanut Caramel,"<p data-start=""0"" data-end=""110"">Salty Peanut Caramel is the perfect clash of sweet and savory — a bold treat that powers your day without compromise.</p>
+<p data-start=""112"" data-end=""318"" data-is-last-node="""" data-is-only-node="""">With a golden caramel layer, a hint of sea salt, and a silky milk chocolate coating, each bar delivers 20g of protein and zero added sugar.</p>",Barebells,Health & Beauty,"","protein bar, snack",true,Title,Default Title,,,,,,,,,55.0,shopify,deny,manual,1.60,2.60,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Barebells_peanut_caramel.png?v=1756215021,1,"",false,,,,,,,,,,,,,,,,,,,,,,high-protein; no-added-msg; no-artificial-flavors; no-artificial-sweeteners,,,,,,,,,,,g,,1.64,active
+barebells-salty-peanut,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Barebells___PeanutCaramel___Description.jpg?v=1756215021,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+barebells-cookies-and-caramel,Barebells | Cookies and Caramel,"<p data-start=""0"" data-end=""149"">Cookies &amp; Caramel is the ultimate treat-meets-fuel combo that delivers on taste and performance.</p>
+<p data-start=""151"" data-end=""358"" data-is-last-node="""" data-is-only-node="""">Featuring crunchy cookie pieces, rich caramel flavor, and a smooth milk chocolate coating, each bar packs 20g of protein with no added sugar. It’s your new go-to for guilt-free indulgence and all-day energy with savage flavour.</p>",Barebells,Health & Beauty,"","protein bar, snack",true,Title,Default Title,,,,,,,,,55.0,shopify,deny,manual,1.60,2.60,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Barebells_cookies_caramel.png?v=1756214959,1,"",false,,,,,,,,,,,,,,,,,,,,,,high-protein; no-added-msg; no-artificial-flavors; no-artificial-sweeteners,,,,,,,,,,,g,,1.64,active
+barebells-cookies-and-caramel,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Barebells___Cookies_Caramel___Description.jpg?v=1756214959,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+barebells-white-salty-peanut,Barebells - White Salty Peanut,"<p data-start=""101"" data-end=""228""><strong data-start=""101"" data-end=""228"">Sweet, salty, and seriously satisfying — Barebells White Salty Peanut is a bold flavor combo that hits all the right notes.</strong></p>
+<p data-start=""230"" data-end=""449"">Loaded with crunchy peanuts, wrapped in a creamy white chocolate coating, and packed with 20g of protein, it’s the perfect balance of indulgence and performance. No added sugar, just crave-worthy fuel to keep you going.</p>",Barebells,Health & Beauty,"","protein bar, snack",true,Title,Default Title,,,,,,,,,55.0,shopify,deny,manual,1.60,2.60,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Barebells_white_salty_peanut.png?v=1756214813,1,"",false,,,,,,,,,,,,,,,,,,,,,,high-protein; no-added-msg; no-artificial-flavors; no-artificial-sweeteners,,,,,,,,,,,g,,1.64,active
+barebells-white-salty-peanut,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Barebells___WhiteSaltyPeanut___Description.jpg?v=1756902233,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+barebells-banana-dream,Barebells - Banana Dream,"<p data-start=""94"" data-end=""228"">Escape into the creamy, nostalgic flavor of Barebells Banana Dream — a guilt-free treat packed with protein and pure satisfaction.</p>
+<p data-start=""230"" data-end=""448"">With its smooth banana taste, rich chocolate coating, and soft, chewy texture, Banana Dream delivers dessert-level indulgence with 20g of protein and no added sugar. It's your go-to for fueling up without slowing down.</p>",Barebells,Health & Beauty,"","protein bar, snack",true,Title,Default Title,,,,,,,,,55.0,shopify,deny,manual,1.60,2.60,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Barebells_banana_dream.png?v=1756214758,1,"",false,,,,,,,,,,,,,,,,,,,,,,high-protein; no-added-msg; no-artificial-flavors; no-artificial-sweeteners,,,,,,,,,,,g,,1.54,active
+barebells-banana-dream,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/Barebells___Banana_Dream___Description.jpg?v=1756214758,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+nocco-bcaa-miami-strawberry,NOCCO BCAA - Miami Strawberry,"<p data-start=""82"" data-end=""231"">Ignite your senses with the sun-soaked flavor of Focus Miami Strawberry — a fresh, fruity spin on Focus's signature performance-boosting formula.</p>
+<p data-start=""233"" data-end=""400"">Juicy and smooth, Miami Strawberry captures the laid-back energy of summer with a burst of ripe berry sweetness that keeps you cool, sharp, and locked in all day long.</p>",NOCCO,Health & Beauty,"","Energy Drinks, Pre-Workout",true,Title,Default Title,,,,,,,,'48,330.0,shopify,deny,manual,1.46,2.40,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/nocco-miami-strawberry-1920.jpg?v=1759327715,1,"",false,,,469,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,g,,1.46,active
+nocco-bcaa-miami-strawberry,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/610oeOg4d6L._AC_SL1000.jpg?v=1759327715,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+nocco-bcaa-focus-grand-sour-copy,NOCCO BCAA - Focus Ramonade,"<p data-start=""107"" data-end=""254"">Power through your day with the smooth, refreshing taste of Focus Ramonade — a vibrant twist on Focus's signature performance-boosting formula.</p>
+<p data-start=""256"" data-end=""398"">Crisp and revitalizing, Ramonade blends citrus and floral notes into a uniquely clean flavor that sharpens your focus and keeps you locked in.</p>",NOCCO,Health & Beauty,"","Energy Drinks, Pre-Workout",true,Title,Default Title,,,,,,,,'48,330.0,shopify,deny,manual,1.46,2.40,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/nocco-ramonade-1920.jpg?v=1759327732,1,"",false,,,469,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,g,,1.46,active
+nocco-bcaa-focus-grand-sour-copy,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/NOCCO_Ramonade_Description.jpg?v=1759327732,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+nocco-bcaa-focus-grand-sour,NOCCO BCAA - Focus Grand Sour,"<p style=""text-align: left;"">Power through your day with the sharp, electrifying taste of Focus Grand Sour — a bold take on Focus's signature performance-boosting formula.<br><br>Zesty and invigorating, Sour delivers a punch of bright citrus zing that wakes up your senses and keeps you dialed in.</p>
+<p data-start=""187"" data-end=""278"" data-is-last-node="""" data-is-only-node="""" style=""text-align: left;""> </p>",NOCCO,Health & Beauty,"","Energy Drinks, Pre-Workout",true,Title,Default Title,,,,,,,,'48,330.0,shopify,deny,manual,1.46,2.40,true,true,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/nocco-grand-sour-1920.jpg?v=1759327747,1,"",false,,,469,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,g,,1.46,active
+nocco-bcaa-focus-grand-sour,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.shopify.com/s/files/1/0940/3557/5114/files/NOCCO_GrandSour_Description.jpg?v=1759327747,2,"",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+creatine,NOCCO BCAA - Juicy Melba,"<p>Fuel your day with the bold, refreshing taste of Juicy Melba — a vibrant twist on NOCCO BCAA’s signature formula.<br><br><span>Juicy Melba combines </span><b>peach and apricot</b><span> flavors with BCAAs, caffeine, and vitamins.</span></p>
+<p><span><br>Perfect for staying energized and supporting muscle recovery <strong>without added sugar</strong>.</span><br></p>",NOCCO,Health & Beauty,"","Energy Drinks, Juicy Melba, Pre-Workout",true,Title,Default Title,,,,,,,,'48,330.0,shopify,deny,manual,1.46,2.40,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0940/3557/5114/files/nocco-juicy-melba-1920_14ce4ac8-07d1-4623-a1c7-ce147994d500.jpg?v=1759327759,1,"",false,,,469,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,g,,1.46,active
